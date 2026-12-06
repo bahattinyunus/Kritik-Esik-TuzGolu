@@ -135,3 +135,7 @@ Sahadaki her aktör (çiftçi, mühendis, yerel yönetici) için hazırlanan **[
 Tuz Gölü Havzası, sadece bir tarım alanı değil, dünyanın en büyük **mavi-karbon (blue-carbon)** yakalama merkezlerinden biri olma potansiyeline sahiptir. Halofit bitkiler, tuzu hapsederken atmosferdeki karbonu da toprağın derinliklerine gömer. LCHI doktrini ile bu süreci hızlandırıyoruz.
 
 > *"Tuz Gölü, bir çöküşün değil; asimetrik mühendislik ile doğayı yeniden anlamanın sıfır noktası olacaktır."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
